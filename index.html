@@ -201,15 +201,15 @@
           <div class="skill-category-card">
             <div class="cat-header">
               <span class="cat-icon">🌐</span>
-              <h3>Networking &amp; Infrastructure</h3>
+              <h3>Networking</h3>
             </div>
             <div class="cat-tags">
               <span class="tag tag-blue">TCP/IP</span>
               <span class="tag tag-blue">DNS / DHCP</span>
               <span class="tag tag-blue">LAN / WAN</span>
               <span class="tag tag-blue">VPN</span>
-              <span class="tag tag-blue">Firewalls</span>
               <span class="tag tag-blue">Ping / Traceroute</span>
+              <span class="tag tag-blue">Cisco Packet Tracer</span>
             </div>
           </div>
 
@@ -217,14 +217,12 @@
           <div class="skill-category-card">
             <div class="cat-header">
               <span class="cat-icon">🖥️</span>
-              <h3>Operating Systems &amp; CLI</h3>
+              <h3>Operating Systems</h3>
             </div>
             <div class="cat-tags">
               <span class="tag tag-purple">Windows 10/11</span>
               <span class="tag tag-purple">Linux (Ubuntu)</span>
-              <span class="tag tag-purple">PowerShell</span>
-              <span class="tag tag-purple">Bash</span>
-              <span class="tag tag-purple">CMD</span>
+              <span class="tag tag-purple">Chrome OS</span>
             </div>
           </div>
 
@@ -442,10 +440,11 @@
       <div class="contact-box">
         <p>Currently seeking entry-level IT Support and Networking roles. Let's discuss how I can add value to your team!</p>
         
-        <form class="contact-form" id="contactForm" action="https://formsubmit.co/danielcedro1316@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New Portfolio Inquiry — IT.DAEVN">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off">
+        <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="c1befe3f-41ec-4c30-a1b7-fdee517cbcc2">
+          <input type="hidden" name="subject" value="New Portfolio Inquiry — IT.DAEVN">
+          <input type="hidden" name="from_name" value="IT.DAEVN Portfolio">
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off">
           <div class="form-row">
             <input type="text" name="name" placeholder="Your Name" required>
             <input type="email" name="email" placeholder="Your Email" required>
@@ -497,17 +496,25 @@
       formStatus.className = 'form-status';
 
       try {
-        const res = await fetch('https://formsubmit.co/ajax/danielcedro1316@gmail.com', {
+        const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { Accept: 'application/json' },
           body: formData
         });
 
-        if (!res.ok) throw new Error('Request failed');
+        const data = await res.json().catch(() => ({}));
+        const isSuccess = res.ok && data.success === true;
 
-        formStatus.textContent = 'Message sent! Thank you for reaching out.';
-        formStatus.className = 'form-status success';
-        contactForm.reset();
+        if (isSuccess) {
+          formStatus.textContent = 'Message sent! Thank you for reaching out.';
+          formStatus.className = 'form-status success';
+          contactForm.reset();
+        } else if (data.message) {
+          formStatus.textContent = data.message;
+          formStatus.className = 'form-status info';
+        } else {
+          throw new Error('Request failed');
+        }
       } catch (err) {
         openMailtoFallback('Could not send automatically—opening your email app instead.');
       } finally {
