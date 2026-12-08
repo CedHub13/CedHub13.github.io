@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel P. Cedro | IT Support & Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- 1. FLOATING CAPSULE NAVBAR                                -->
+  <!-- ========================================================= -->
+  <header class="navbar-wrapper">
+    <nav class="floating-nav">
+      <a href="#" class="nav-logo">IT<span class="dot">.</span>DAEVN</a>
+      
+      <div class="nav-links">
+        <a href="#" class="active-nav">Home</a>
+        <a href="#about">About &amp; Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light or dark mode">
+          <svg class="trace-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="trace-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <a href="Cedro, Daniel P.-UpdatedCV.pdf" target="_blank" rel="noopener noreferrer" class="nav-resume-btn">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-container">
+
+    <!-- ========================================================= -->
+    <!-- 2. HERO SECTION (MIRRORED: PHOTO & TERMINAL SA KALIWA)    -->
+    <!-- ========================================================= -->
+    <section class="hero-section">
+      <div class="hero-layout">
+        
+        <!-- [KALIWA]: PHOTO + BADGE + JSON TERMINAL -->
+        <div class="hero-left">
+          
+          <div class="avatar-card-wrapper">
+            <div class="avatar-wrapper">
+              <img src="profilepic.jfif" alt="Daniel P. Cedro" class="profile-img">
+            </div>
+            <div class="school-badge">
+              <svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+              IT Graduate &bull; PSU 2026
+            </div>
+          </div>
+
+          <!-- THE CODE TERMINAL WINDOW (profile.json) -->
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">profile.json</span>
+            </div>
+            <div class="terminal-body">
+              <pre><code>{
+  <span class="json-key">"name"</span>: <span class="json-str">"Daniel Cedro"</span>,
+  <span class="json-key">"alias"</span>: <span class="json-str">"Ced"</span>,
+  <span class="json-key">"role"</span>: [
+    <span class="json-str">"IT Support Specialist"</span>,
+    <span class="json-str">"IoT Developer"</span>
+  ],
+  <span class="json-key">"stack"</span>: [
+    <span class="json-str">"C++"</span>, <span class="json-str">"Java"</span>, <span class="json-str">"Python"</span>,
+    <span class="json-str">"JavaScript"</span>, <span class="json-str">"Networking"</span>
+  ],
+  <span class="json-key">"location"</span>: <span class="json-str">"Muntinlupa, PH"</span>,
+  <span class="json-key">"status"</span>: <span class="json-str">"open_to_work"</span><span class="cursor">|</span>
+}</code></pre>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- [KANAN]: TEXT, BUTTONS, AT STATS -->
+        <div class="hero-right">
+          
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Daniel Cedro</span>
+          </h1>
+
+          <p class="hero-role">
+            Aspiring IT Support &amp; <span class="role-accent">Network Professional</span>
+          </p>
+
+          <p class="hero-bio">
+            BS Information Technology graduate from Pampanga State University with hands-on experience in 
+            hardware diagnostics, system administration, and network troubleshooting during government OJT. 
+            Project Manager and IoT Developer of <strong>Segur-Ulo</strong>, an ESP32-based smart cyclist helmet programmed with Arduino IDE.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Projects &rarr;</a>
+            <a href="https://www.linkedin.com/in/daniel-cedro-a95a77370" target="_blank" class="btn btn-outline">LinkedIn Profile &nearr;</a>
+            <a href="#contact" class="btn btn-dark">Let's Connect</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>2026</h3>
+              <p>BSIT GRADUATE</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <h3>2+</h3>
+              <p>ROLES (OJT / FREELANCE)</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <h3 class="highlight-stat">IoT Lead</h3>
+              <p>SEGUR-ULO CAPSTONE</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. ABOUT & SKILLS SECTION (EXACT ARVIN 2-COLUMN LAYOUT)    -->
+    <!-- ========================================================= -->
+    <section id="about" class="section">
+      
+      <div class="section-header-center">
+        <span class="section-tag">TECHNICAL EXPERTISE</span>
+      </div>
+
+      <div class="about-grid">
+        
+        <!-- KALIWA: MINI PROFILE, SLOGAN, NARRATIVE, EDUCATION CARD -->
+        <div class="about-left">
+          
+          <div class="mini-profile-card">
+            <img src="profilepic.jfif" alt="Daniel Cedro" class="mini-avatar">
+            <div>
+              <h4>Daniel P. Cedro</h4>
+              <p class="mini-subtitle">Aspiring IT Support &amp; Network Professional</p>
+              <p class="mini-location">
+                <svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Muntinlupa City, PH
+              </p>
+            </div>
+          </div>
+
+          <h2 class="about-slogan">
+            Delivering robust IT solutions with technical precision.
+          </h2>
+
+          <div class="about-paragraphs">
+            <p>
+              I am a driven IT graduate from Pampanga State University (Class of 2026) with a strong foundation in computer networking, hardware infrastructure, and software systems. I am currently studying for CCNA and continuously learning new and emerging technologies to stay ahead in a fast-changing industry.
+            </p>
+            <p>
+              My hands-on experience in hardware troubleshooting and system administration comes from my government OJT at the Municipality of Minalin, where I diagnosed PC issues, configured operating systems, and provided patient, reliable support to office staff.
+            </p>
+            <p>
+              On our capstone project, I led the team in designing and building Segur-Ulo, a smart cyclist helmet integrating sensors, microcontrollers, and C++ Arduino firmware. I am also backed by foundations in Java, Python, and modern web standards (HTML5, CSS3, JavaScript). Seeking entry-level IT roles.
+            </p>
+          </div>
+
+          <!-- Education Card sa Ilalim -->
+          <div class="education-card">
+            <div class="edu-icon">
+              <svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+            </div>
+            <div class="edu-info">
+              <h3>Bachelor of Science in Information Technology</h3>
+              <p>Pampanga State University</p>
+              <div class="edu-meta">
+                <span>2022 &mdash; 2026</span>
+                <span class="badge-pill">BSIT Graduate</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- KANAN: 6 CATEGORIZED SKILL BOXES -->
+        <div class="about-right">
+          
+          <!-- Box 1 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <span class="cat-icon"><svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="cat-tags">
+              <span class="tag tag-cyan">C++</span>
+              <span class="tag tag-cyan">Java</span>
+              <span class="tag tag-cyan">Python</span>
+              <span class="tag tag-cyan">JavaScript</span>
+              <span class="tag tag-cyan">HTML5</span>
+              <span class="tag tag-cyan">CSS3</span>
+            </div>
+          </div>
+
+          <!-- Box 2 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <span class="cat-icon"><svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <h3>Networking</h3>
+            </div>
+            <div class="cat-tags">
+              <span class="tag tag-blue">TCP/IP</span>
+              <span class="tag tag-blue">DNS / DHCP</span>
+              <span class="tag tag-blue">LAN / WAN</span>
+              <span class="tag tag-blue">VPN</span>
+              <span class="tag tag-blue">Ping / Traceroute</span>
+              <span class="tag tag-blue">Cisco Packet Tracer</span>
+            </div>
+          </div>
+
+          <!-- Box 3 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <span class="cat-icon"><svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
+              <h3>Operating Systems</h3>
+            </div>
+            <div class="cat-tags">
+              <span class="tag tag-purple">Windows 10/11</span>
+              <span class="tag tag-purple">Linux (Ubuntu)</span>
+              <span class="tag tag-purple">Chrome OS</span>
+            </div>
+          </div>
+
+          <!-- Box 4 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <span class="cat-icon"><svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+              <h3>Hardware &amp; IT Support</h3>
+            </div>
+            <div class="cat-tags">
+              <span class="tag tag-green">PC Assembly</span>
+              <span class="tag tag-green">Hardware Diagnostics</span>
+              <span class="tag tag-green">Preventive Maintenance</span>
+              <span class="tag tag-green">IT Ticketing</span>
+            </div>
+          </div>
+
+          <!-- Box 5 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <span class="cat-icon"><svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+              <h3>System Administration &amp; Cloud</h3>
+            </div>
+            <div class="cat-tags">
+              <span class="tag tag-orange">Active Directory</span>
+              <span class="tag tag-orange">Group Policy</span>
+              <span class="tag tag-orange">Virtual Machines</span>
+              <span class="tag tag-orange">Cloud Fundamentals</span>
+            </div>
+          </div>
+
+          <!-- Box 6 -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <span class="cat-icon"><svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span>
+              <h3>IoT &amp; Hardware Engineering</h3>
+            </div>
+            <div class="cat-tags">
+              <span class="tag tag-pink">ESP32</span>
+              <span class="tag tag-pink">Arduino IDE</span>
+              <span class="tag tag-pink">Sensor Integration</span>
+              <span class="tag tag-pink">Wearables</span>
+              <span class="tag tag-pink">Microcontrollers</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. PROJECTS SHOWCASE (EXACT ARVIN 3-COLUMN CARDS)          -->
+    <!-- ========================================================= -->
+    <section id="projects" class="section">
+      
+      <div class="section-title-wrap">
+        <h2 class="section-title-large">Projects Showcase</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="projects-showcase-grid">
+        
+        <!-- PROJECT 1: SEGUR-ULO -->
+        <div class="project-showcase-card">
+          <div class="card-top-badges">
+            <span class="category-badge purple">IoT &amp; Security</span>
+            <span class="date-badge">Nov 2025 &mdash; May 2026</span>
+          </div>
+          
+          <div class="project-img-box">
+            <img src="eccd3335-cbc6-4779-8573-93ff1271e6dc.jfif" alt="Segur-Ulo Helmet" class="card-img">
+          </div>
+
+          <div class="card-content">
+            <h3>Segur-Ulo</h3>
+            <p class="card-subtitle">IoT Smart Cyclist Helmet Predictive Safety System</p>
+            <p class="card-desc">
+              A smart safety IoT device for cyclists powered by an ESP32 microcontroller, designed to prevent road accidents through impact detection sensors and firmware logic.
+            </p>
+
+            <div class="card-tech-pills">
+              <span>ESP32</span>
+              <span>Arduino IDE</span>
+              <span>C++</span>
+              <span>Sensors</span>
+              <span>Hardware</span>
+              <span>Prototyping</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. EXPERIENCE & JOURNEY (EXACT ARVIN VERTICAL TIMELINE)    -->
+    <!-- ========================================================= -->
+    <section id="experience" class="section">
+      
+      <div class="section-title-wrap">
+        <h2 class="section-title-large">Experience &amp; Journey</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="vertical-timeline-wrapper">
+        
+        <!-- TIMELINE ITEM 1: MINALIN -->
+        <div class="timeline-entry">
+          <div class="timeline-marker">
+            <div class="marker-icon">
+              <svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3l9-5z"/></svg>
+            </div>
+          </div>
+          
+          <div class="timeline-box">
+            <div class="box-top">
+              <span class="role-type-pill">Professional Experience</span>
+              <span class="box-dates">Feb 2026 &mdash; May 2026</span>
+            </div>
+            
+            <h3 class="entry-title">OJT Intern &bull; IT Support</h3>
+            <p class="entry-company">Municipality of Minalin &bull; <span>Pampanga, Philippines</span></p>
+            
+            <ul class="entry-bullets">
+              <li>Diagnosed and resolved hardware and operating system issues on office computers, reducing equipment downtime.</li>
+              <li>Conducted routine hardware inspection, cleaning, and preventive maintenance to extend machine lifespans.</li>
+              <li>Delivered friendly, hands-on technical support to municipal office personnel, improving day-to-day productivity.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 2: REMOTASKS -->
+        <div class="timeline-entry">
+          <div class="timeline-marker">
+            <div class="marker-icon">
+              <svg class="trace-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10H3V6a1 1 0 0 1 1-1z"/><path d="M2 16h20l-1.5 3h-17L2 16z"/></svg>
+            </div>
+          </div>
+          
+          <div class="timeline-box">
+            <div class="box-top">
+              <span class="role-type-pill">Crowd Freelancing</span>
+              <span class="box-dates">June 2022 &mdash; Sept 2025</span>
+            </div>
+            
+            <h3 class="entry-title">Quality Assurance Auditor</h3>
+            <p class="entry-company">Remotasks &bull; <span>USA</span></p>
+            
+            <ul class="entry-bullets">
+              <li>Annotated and reviewed 2D data for AI and robotics projects.</li>
+              <li>Checked other taskers' work against client guidelines and corrected labeling errors.</li>
+              <li>Followed updated instructions on each project.</li>
+              <li>Worked on several projects at once, remotely, and managed own time and deadlines.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. CERTIFICATIONS SECTION                                 -->
+    <!-- ========================================================= -->
+    <section class="section">
+      <div class="section-title-wrap">
+        <h2 class="section-title-large">Certifications</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card has-preview" tabindex="0">
+          <span class="cert-badge">Palo Alto Networks</span>
+          <h3>Cybersecurity Fundamentals</h3>
+          <p>Verified Technical Credential</p>
+          <span class="cert-hover-hint">Hover to view certificate</span>
+          <div class="cert-preview">
+            <img src="Corporate Cybersecurity Completion Certificate.webp" alt="Palo Alto Networks Cybersecurity Fundamentals Certificate">
+          </div>
+        </div>
+        <div class="cert-card has-preview" tabindex="0">
+          <span class="cert-badge">Palo Alto Networks</span>
+          <h3>Network Security Fundamentals</h3>
+          <p>Verified Technical Credential</p>
+          <span class="cert-hover-hint">Hover to view certificate</span>
+          <div class="cert-preview">
+            <img src="Palo Alto Networks Completion Certificate.webp" alt="Palo Alto Networks Network Security Fundamentals Certificate">
+          </div>
+        </div>
+        <div class="cert-card">
+          <span class="cert-badge">IBM SkillsBuild</span>
+          <h3>Cloud Computing Courses</h3>
+          <p>Cloud Architecture &amp; Fundamentals</p>
+        </div>
+        <div class="cert-card">
+          <span class="cert-badge">Google.org &bull; ASEAN</span>
+          <h3>AI Ready ASEAN Modules</h3>
+          <p>Artificial Intelligence Foundations</p>
+        </div>
+        <div class="cert-card has-preview" tabindex="0">
+          <span class="cert-badge">Erovoutika International Academy</span>
+          <h3>AI Robotics &amp; Electronics Level II</h3>
+          <p>Verified Technical Credential</p>
+          <span class="cert-hover-hint">Hover to view certificate</span>
+          <div class="cert-preview">
+            <img src="Screenshot 2026-10-30 160450.png" alt="Erovoutika International Academy AI Robotics & Electronics Level II Certificate">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 7. CONTACT SECTION                                        -->
+    <!-- ========================================================= -->
+    <section id="contact" class="section">
+      <div class="section-title-wrap">
+        <h2 class="section-title-large">Get In Touch</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="contact-box">
+        <p>Currently seeking entry-level IT Support and Networking roles. Let's discuss how I can add value to your team!</p>
+        
+        <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="c1befe3f-41ec-4c30-a1b7-fdee517cbcc2">
+          <input type="hidden" name="subject" value="New Portfolio Inquiry — IT.DAEVN">
+          <input type="hidden" name="from_name" value="IT.DAEVN Portfolio">
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <textarea name="message" rows="4" placeholder="Your Message..." required></textarea>
+          <button type="submit" class="btn btn-primary" id="submitBtn">Send Message &rarr;</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+
+        <p class="contact-direct">Or email me directly at <a href="mailto:danielcedro1316@gmail.com">danielcedro1316@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 it.daevn &bull; All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+
+    const applyTheme = (theme) => {
+      root.setAttribute('data-theme', theme);
+      localStorage.setItem('portfolio-theme', theme);
+    };
+
+    const savedTheme = localStorage.getItem('portfolio-theme') || 'light';
+    applyTheme(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(contactForm);
+      const senderName = (formData.get('name') || '').toString().trim();
+      const senderEmail = (formData.get('email') || '').toString().trim();
+      const message = (formData.get('message') || '').toString().trim();
+
+      const openMailtoFallback = (note) => {
+        const subject = encodeURIComponent(`Portfolio Inquiry from ${senderName || 'Visitor'}`);
+        const body = encodeURIComponent(`Name: ${senderName}\nEmail: ${senderEmail}\n\n${message}`);
+        window.location.href = `mailto:danielcedro1316@gmail.com?subject=${subject}&body=${body}`;
+        formStatus.textContent = note;
+        formStatus.className = 'form-status info';
+      };
+
+      if (window.location.protocol === 'file:') {
+        openMailtoFallback('Opening your email app (auto-send activates once hosted online).');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      formStatus.textContent = '';
+      formStatus.className = 'form-status';
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: formData
+        });
+
+        const data = await res.json().catch(() => ({}));
+        const isSuccess = res.ok && data.success === true;
+
+        if (isSuccess) {
+          formStatus.textContent = 'Message sent! Thank you for reaching out.';
+          formStatus.className = 'form-status success';
+          contactForm.reset();
+        } else if (data.message) {
+          formStatus.textContent = data.message;
+          formStatus.className = 'form-status info';
+        } else {
+          throw new Error('Request failed');
+        }
+      } catch (err) {
+        openMailtoFallback('Could not send automatically—opening your email app instead.');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Send Message &rarr;';
+      }
+    });
+  </script>
+</body>
+</html>
